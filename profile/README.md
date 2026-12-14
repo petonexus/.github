@@ -4,7 +4,7 @@
 
 ### PC game mods, modding tools, and Gymmons
 
-[Trails VR](https://www.trailsvr.pro) · [Gymmons](https://gymmons.app/app) · [Ko-fi](https://ko-fi.com/E1M127SS9U)
+[Trails VR](https://www.trailsvr.pro) · [Gymmons](https://gymmons.app/app) · [Ko-fi](https://ko-fi.com/petonexus)
 
 </div>
 
@@ -19,6 +19,8 @@ Petonexus is a one-person indie studio. It makes mods for PC games (VR, graphics
 | [Moddin Desktop](#moddin-desktop) | Reversible mod manager for Windows | [Public beta](https://github.com/petonexus/moddin-desktop/releases) |
 
 ## Trails of Cold Steel VR
+
+<a href="https://youtu.be/BCXjr3M0slI"><img src="https://img.youtube.com/vi/BCXjr3M0slI/maxresdefault.jpg" alt="Watch the Trails of Cold Steel VR gameplay video" width="640"></a>
 
 A free, fan-made OpenXR mod for the Steam version of *The Legend of Heroes: Trails of Cold Steel* (PC v1.6, English). Tested with Meta Quest 3 and Virtual Desktop.
 
@@ -59,7 +61,7 @@ A mod manager for Windows 10/11 x64, in public beta. It detects your Steam and E
 
 ## Support
 
-Everything here is built independently. If a mod or Gymmons made your day, you can support development on [Ko-fi](https://ko-fi.com/E1M127SS9U). Found a bug? Open an issue in that project's repository.
+Everything here is built independently. If a mod or Gymmons made your day, you can support development on [Ko-fi](https://ko-fi.com/petonexus). Found a bug? Open an issue in that project's repository.
 
 ## Credits
 
