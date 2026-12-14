@@ -16,6 +16,8 @@ Petonexus is a one-person indie studio. It makes mods for PC games (VR, graphics
 | [Gymmons](#gymmons) | Fitness game with collectible creatures, Android and iPhone | On both stores |
 | [FFT Auto Chess](#fft-auto-chess) | Auto chess mode for Final Fantasy Tactics | In development |
 | [Cold Steel DLSS](#cold-steel-dlss) | NVIDIA DLAA for Trails of Cold Steel on a regular monitor | [Public pre-release](https://github.com/petonexus/cold-steel-dlss-releases/releases) |
+| [Class VII HD](#class-vii-hd) | 2x textures and proportion tweaks for the Trails of Cold Steel playable cast | [On Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/9) |
+| [Pixel Revival](#pixel-revival) | Trails of Cold Steel I redrawn as pixel-art sprites | Prototype |
 | [Moddin Desktop](#moddin-desktop) | Reversible mod manager for Windows | [Public beta](https://github.com/petonexus/moddin-desktop/releases) |
 
 ## Trails of Cold Steel VR
@@ -53,6 +55,20 @@ A free mod for playing *Trails of Cold Steel* on a regular monitor. It applies N
 
 [Download and install](https://github.com/petonexus/cold-steel-dlss-releases) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/7)
 
+## Class VII HD
+
+<img src="https://www.trailsvr.pro/room/cards/hd-uniform.webp" alt="Class VII HD: the playable cast in uniform, before and after" width="720">
+
+A free add-on for *Trails of Cold Steel* on PC. It doubles the texture detail of the ten playable characters, in their regular and summer uniforms, and makes light proportion tweaks based on the game's own character art. It's a single .p3a file for the game's mods folder and works on a regular monitor or in VR.
+
+[Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/9)
+
+## Pixel Revival
+
+*Trails of Cold Steel I*, start to finish, in pixel art. The characters become pixel-art sprites standing inside the game's own 3D world, so walls still hide them and stairs still lift them, while the game keeps running movement, dialogue, and battles. The prototype covers the town of Trista, floors of the old schoolhouse, and full battles with all ten party members. It plays on a regular monitor. No download yet.
+
+[Project page](https://www.trailsvr.pro/pixel-revival/)
+
 ## Moddin Desktop
 
 A mod manager for Windows 10/11 x64, in public beta. It detects your Steam and Epic games, then previews, backs up, verifies, and rolls back every change it makes. Install recipes cover tools such as UEVR, OBS VR Capture, OptiScaler, and ReShade, and anyone can add one to the [community recipe catalog](https://github.com/petonexus/moddin-community-capabilities) without touching the app.
@@ -70,4 +86,4 @@ Everything here is built independently. If a mod or Gymmons made your day, you c
 
 ## Disclaimer
 
-Trails of Cold Steel VR, Cold Steel DLSS, and FFT Auto Chess are independent, fan-made mods. They are not affiliated with or endorsed by Nihon Falcom, Square Enix, or the publishers of the supported games. Game names and related trademarks belong to their owners. Gymmons and Moddin are original Petonexus projects.
+Trails of Cold Steel VR, Cold Steel DLSS, Class VII HD, Pixel Revival, and FFT Auto Chess are independent, fan-made mods. They are not affiliated with or endorsed by Nihon Falcom, Square Enix, or the publishers of the supported games. Game names and related trademarks belong to their owners. Gymmons and Moddin are original Petonexus projects.
