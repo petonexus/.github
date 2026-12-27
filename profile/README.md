@@ -7,21 +7,21 @@ A one-person studio making PC mods, modding tools and a mobile fitness game.
 <table>
   <tr>
     <td align="center" valign="top" width="420">
-      <a href="#trails-of-cold-steel"><img src="https://www.trailsvr.pro/px/arcus.png" width="54" alt=""><br><b>Trails of Cold Steel</b></a><br>
+      <a href="#user-content-trails-of-cold-steel"><img src="https://www.trailsvr.pro/px/arcus.png" width="54" alt=""><br><b>Trails of Cold Steel</b></a><br>
       <sub>VR &amp; visual mods</sub>
     </td>
     <td align="center" valign="top" width="420">
-      <a href="#final-fantasy-tactics"><img src="https://fft-autochess.trailsvr.pro/game/icons/battle.png" height="54" alt=""><br><b>Final Fantasy Tactics</b></a><br>
+      <a href="#user-content-final-fantasy-tactics"><img src="https://fft-autochess.trailsvr.pro/game/icons/battle.png" height="54" alt=""><br><b>Final Fantasy Tactics</b></a><br>
       <sub>Auto Chess beta</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="#gymmons"><img src="https://gymmons.app/images/gymmons/nature/capybud/original/default.png" width="54" alt=""><br><b>Gymmons</b></a><br>
+      <a href="#user-content-gymmons"><img src="https://gymmons.app/images/gymmons/nature/capybud/original/default.png" width="54" alt=""><br><b>Gymmons</b></a><br>
       <sub>Mobile fitness game</sub>
     </td>
     <td align="center" valign="top">
-      <a href="#moddin-desktop"><img src="https://raw.githubusercontent.com/petonexus/moddin-desktop/main/src-tauri/icons/128x128@2x.png" width="54" alt=""><br><b>Moddin Desktop</b></a><br>
+      <a href="#user-content-moddin-desktop"><img src="https://raw.githubusercontent.com/petonexus/moddin-desktop/main/src-tauri/icons/128x128@2x.png" width="54" alt=""><br><b>Moddin Desktop</b></a><br>
       <sub>PC mod manager</sub>
     </td>
   </tr>
@@ -31,7 +31,7 @@ A one-person studio making PC mods, modding tools and a mobile fitness game.
 
 ## Trails of Cold Steel
 
-[VR](#trails-of-cold-steel-vr) · [DLSS](#cold-steel-dlss) · [Class VII HD](#class-vii-hd) · [Pixel Revival](#pixel-revival) · [Site ↗](https://www.trailsvr.pro)
+[VR](#user-content-trails-of-cold-steel-vr) · [DLSS](#user-content-cold-steel-dlss) · [Class VII HD](#user-content-class-vii-hd) · [Pixel Revival](#user-content-pixel-revival) · [Site ↗](https://www.trailsvr.pro)
 
 ### Trails of Cold Steel VR
 
@@ -116,6 +116,6 @@ The Trails of Cold Steel and Final Fantasy Tactics mods are independent fan proj
 
 <div align="center">
 
-[Back to top](#petonexus) · [Support on Ko-fi](https://ko-fi.com/petonexus)
+[Back to top](#user-content-petonexus) · [Support on Ko-fi](https://ko-fi.com/petonexus)
 
 </div>
