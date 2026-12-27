@@ -2,88 +2,120 @@
 
 # Petonexus
 
-### PC game mods, modding tools, and Gymmons
+A one-person studio making PC mods, modding tools and a mobile fitness game.
 
-[Trails VR](https://www.trailsvr.pro) · [Gymmons](https://gymmons.app/app) · [Ko-fi](https://ko-fi.com/petonexus)
+<table>
+  <tr>
+    <td align="center" valign="top" width="420">
+      <a href="#trails-of-cold-steel"><img src="https://www.trailsvr.pro/px/arcus.png" width="54" alt=""><br><b>Trails of Cold Steel</b></a><br>
+      <sub>VR &amp; visual mods</sub>
+    </td>
+    <td align="center" valign="top" width="420">
+      <a href="#final-fantasy-tactics"><img src="https://fft-autochess.trailsvr.pro/game/icons/battle.png" height="54" alt=""><br><b>Final Fantasy Tactics</b></a><br>
+      <sub>Auto Chess beta</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="#gymmons"><img src="https://gymmons.app/images/gymmons/nature/capybud/original/default.png" width="54" alt=""><br><b>Gymmons</b></a><br>
+      <sub>Mobile fitness game</sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="#moddin-desktop"><img src="https://raw.githubusercontent.com/petonexus/moddin-desktop/main/src-tauri/icons/128x128@2x.png" width="54" alt=""><br><b>Moddin Desktop</b></a><br>
+      <sub>PC mod manager</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
-Petonexus is a one-person indie studio. It makes mods for PC games (VR, graphics, and new game modes), a mod manager you can always roll back, and **Gymmons**, an original fitness game where real workouts hatch and evolve creatures.
+## Trails of Cold Steel
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| [Trails of Cold Steel VR](#trails-of-cold-steel-vr) | Native OpenXR VR mod | [Public release](https://github.com/petonexus/tocs-vr-releases/releases/latest) |
-| [Gymmons](#gymmons) | Fitness game with collectible creatures, Android and iPhone | On both stores |
-| [FFT Auto Chess](#fft-auto-chess) | Auto chess mode for Final Fantasy Tactics | In development |
-| [Cold Steel DLSS](#cold-steel-dlss) | NVIDIA DLAA for Trails of Cold Steel on a regular monitor | [Public pre-release](https://github.com/petonexus/cold-steel-dlss-releases/releases) |
-| [Class VII HD](#class-vii-hd) | 2x textures and proportion tweaks for the Trails of Cold Steel playable cast | [On Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/9) |
-| [Pixel Revival](#pixel-revival) | Trails of Cold Steel I redrawn as pixel-art sprites | Prototype |
-| [Moddin Desktop](#moddin-desktop) | Reversible mod manager for Windows | [Public beta](https://github.com/petonexus/moddin-desktop/releases) |
+[VR](#trails-of-cold-steel-vr) · [DLSS](#cold-steel-dlss) · [Class VII HD](#class-vii-hd) · [Pixel Revival](#pixel-revival) · [Site ↗](https://www.trailsvr.pro)
 
-## Trails of Cold Steel VR
+### Trails of Cold Steel VR
 
-<a href="https://youtu.be/BCXjr3M0slI"><img src="https://img.youtube.com/vi/BCXjr3M0slI/maxresdefault.jpg" alt="Watch the Trails of Cold Steel VR gameplay video" width="640"></a>
+<a href="https://youtu.be/BCXjr3M0slI"><img align="right" width="30%" src="https://img.youtube.com/vi/BCXjr3M0slI/maxresdefault.jpg" alt="Watch Trails of Cold Steel VR gameplay"></a>
 
-A free, fan-made OpenXR mod for the Steam version of *The Legend of Heroes: Trails of Cold Steel* (PC v1.6, English). Tested with Meta Quest 3 and Virtual Desktop.
+Explore Thors Military Academy in first person with tracked hands. For turn-based battles, lean over a miniature battlefield, use the original camera or try experimental first-person combat.
 
-- Explore in stereo first person, with head tracking, a visible body, and hands tracked through Touch controllers.
-- Fight turn-based battles from the original third-person camera, an adjustable tabletop miniature, or experimental first person.
-- Use palm-mounted battle commands, a wrist minimap, and floating panels for dialogue and results, all optional.
+Free OpenXR mod for the English Steam release (PC v1.6). Requires Virtual Desktop.
+
+**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest)** · [Guide](https://www.trailsvr.pro/guide/) · [Video](https://youtu.be/BCXjr3M0slI) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6)
+
+<details>
+<summary>VR controls and comfort</summary>
+
+- Draw a weapon with your Touch controllers and select battle commands from your palm.
+- Check the minimap on your wrist and read dialogue on floating panels.
 - Play seated or standing, with snap or smooth turning.
 
-[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest) · [Install guide](https://www.trailsvr.pro/guide/) · [Gameplay video](https://youtu.be/BCXjr3M0slI) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6)
+Earlier builds were tested on Meta Quest 3 with Virtual Desktop.
+
+</details>
+
+### Cold Steel DLSS
+
+On a monitor, NVIDIA DLAA smooths edges in the 3D world at your chosen resolution without changing menus or text. Requires an NVIDIA RTX card and PC v1.6.
+
+**[Download pre-release](https://github.com/petonexus/cold-steel-dlss-releases/releases)** · [Guide](https://github.com/petonexus/cold-steel-dlss-releases) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/7)
+
+### Class VII HD
+
+<a href="https://www.trailsvr.pro/room/cards/hd-uniform.webp"><img align="right" width="30%" src="https://www.trailsvr.pro/room/cards/hd-uniform.webp" alt="Class VII in uniform before and after the HD mod"></a>
+
+One `.p3a` file doubles the texture resolution for all ten playable characters and adjusts their proportions to match the original art. Both regular and summer uniforms work on a monitor or in VR.
+
+**[Download on Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/9)** · [Before and after](https://www.trailsvr.pro/room/cards/hd-uniform.webp)
+
+### Pixel Revival
+
+<a href="https://www.trailsvr.pro/room/cards/pixel-battle-1.webp"><img align="right" width="30%" src="https://www.trailsvr.pro/room/cards/pixel-battle-1.webp" alt="Class VII fighting a monster as pixel-art sprites"></a>
+
+Pixel-art sprites move through the original 3D world on a regular monitor. Explore Trista and the old schoolhouse, where all ten party members can fight as sprites.
+
+**Prototype** · No public download yet.
+
+**[Project page](https://www.trailsvr.pro/pixel-revival/)** · [Battle screenshot](https://www.trailsvr.pro/room/cards/pixel-battle-1.webp)
+
+## Final Fantasy Tactics
+
+### FFT Auto Chess
+
+<a href="https://fft-autochess.trailsvr.pro/media/battle.webp"><img align="right" width="30%" src="https://fft-autochess.trailsvr.pro/media/battle.webp" alt="An Auto Chess battle on Mandalia Plain"></a>
+
+Pick a commander and build a squad from 42 units. Combine three copies of a unit to earn a star. Set your formation, then watch your team take on four AI rivals across Ivalice.
+
+Free single-player beta for *The Ivalice Chronicles* (Steam, Enhanced) on Windows x64. Available in English, Brazilian Portuguese and Spanish.
+
+**[Download beta](https://github.com/petonexus/fft-autochess/releases)** · [Install guide](https://github.com/petonexus/fft-autochess#english) · [Report a bug](https://github.com/petonexus/fft-autochess/issues/new/choose)
 
 ## Gymmons
 
-An original workout game for Android and iPhone. Training days earn XP, hatch GymOvos, and evolve the Gymmons in your collection.
+Earn XP, hatch GymOvos and evolve your Gymmons with real workouts. Log a session or import it from Health Connect or Apple Health. Fill your Gymdex, keep your streak going and challenge friends in private leagues.
 
-- Log activities, duration, notes, and photos, or import workouts from Health Connect (Android) or Apple Health (iPhone).
-- Collect creatures with original art, track them in your Gymdex, and build an active team.
-- Keep your streak on the workout calendar, and invite friends to private leagues with weekly rankings and automatic battles.
-
-[Website](https://gymmons.app/app) · [Google Play](https://play.google.com/store/apps/details?id=com.petonexus.gymmonsfront) · [App Store](https://apps.apple.com/br/app/gymmons/id6798862893)
-
-## FFT Auto Chess
-
-A TFT-style auto chess mode for *Final Fantasy Tactics: The Ivalice Chronicles* (Steam, Enhanced), built as a Reloaded-II mod. Choose **Auto Chess** on the title screen, pick a commander, recruit units from Ivalice, and form alliances to outlast four rivals. Between automatic battles, you run the shop, equip items, and place your team on the game's own battlefields.
-
-The interface is in English, Brazilian Portuguese, and Spanish, and it plays with keyboard, controller, or mouse. Not released yet.
-
-## Cold Steel DLSS
-
-A free mod for playing *Trails of Cold Steel* on a regular monitor. It applies NVIDIA DLAA to the 3D scene at your chosen resolution and leaves the menus and HUD untouched. Requires an NVIDIA RTX card and PC version 1.6.
-
-[Download and install](https://github.com/petonexus/cold-steel-dlss-releases) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/7)
-
-## Class VII HD
-
-<img src="https://www.trailsvr.pro/room/cards/hd-uniform.webp" alt="Class VII HD: the playable cast in uniform, before and after" width="720">
-
-A free add-on for *Trails of Cold Steel* on PC. It doubles the texture detail of the ten playable characters, in their regular and summer uniforms, and makes light proportion tweaks based on the game's own character art. It's a single .p3a file for the game's mods folder and works on a regular monitor or in VR.
-
-[Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/9)
-
-## Pixel Revival
-
-*Trails of Cold Steel I*, start to finish, in pixel art. The characters become pixel-art sprites standing inside the game's own 3D world, so walls still hide them and stairs still lift them, while the game keeps running movement, dialogue, and battles. The prototype covers the town of Trista, floors of the old schoolhouse, and full battles with all ten party members. It plays on a regular monitor. No download yet.
-
-[Project page](https://www.trailsvr.pro/pixel-revival/)
+**[Google Play](https://play.google.com/store/apps/details?id=com.petonexus.gymmonsfront)** · **[App Store](https://apps.apple.com/br/app/gymmons/id6798862893)** · [Gymmons website](https://gymmons.app/app)
 
 ## Moddin Desktop
 
-A mod manager for Windows 10/11 x64, in public beta. It detects your Steam and Epic games, then previews, backs up, verifies, and rolls back every change it makes. Install recipes cover tools such as UEVR, OBS VR Capture, OptiScaler, and ReShade, and anyone can add one to the [community recipe catalog](https://github.com/petonexus/moddin-community-capabilities) without touching the app.
+Moddin finds your Steam and Epic games on Windows 10 and 11 (x64). Preview each change before installation and roll it back later from an automatic backup. [Community recipes](https://github.com/petonexus/moddin-community-capabilities) include UEVR, OBS VR Capture, OptiScaler and ReShade.
 
-[Download the beta](https://github.com/petonexus/moddin-desktop/releases) · [User guide](https://github.com/petonexus/moddin-desktop/blob/main/docs/USER-GUIDE.md) · [Submit a recipe](https://github.com/petonexus/moddin-community-capabilities/blob/main/SUBMITTING.md)
+**[Download beta](https://github.com/petonexus/moddin-desktop/releases)** · [User guide](https://github.com/petonexus/moddin-desktop/blob/main/docs/USER-GUIDE.md) · [Submit a recipe](https://github.com/petonexus/moddin-community-capabilities/blob/main/SUBMITTING.md)
 
-## Support
+---
 
-Everything here is built independently. If a mod or Gymmons made your day, you can support development on [Ko-fi](https://ko-fi.com/petonexus). Found a bug? Open an issue in that project's repository.
-
-## Credits
+<details>
+<summary>Credits and disclaimer</summary>
 
 - Trails VR loads through [SenPatcher](https://github.com/AdmiralCurtiss/SenPatcher) by AdmiralCurtiss.
-- FFT Auto Chess runs on [Reloaded-II](https://github.com/Reloaded-Project/Reloaded-II) and builds on Nenkai's [FFT Mod Loader](https://github.com/Nenkai/fftivc.utility.modloader) and [FaithFramework](https://github.com/Nenkai/FaithFramework), and on skeewirt's [fft-tic-reference](https://github.com/skeewirt/fft-tic-reference).
+- FFT Auto Chess runs on [Reloaded-II](https://github.com/Reloaded-Project/Reloaded-II) and uses Nenkai's [FFT Mod Loader](https://github.com/Nenkai/fftivc.utility.modloader) and [FaithFramework](https://github.com/Nenkai/FaithFramework). Development also draws on skeewirt's [fft-tic-reference](https://github.com/skeewirt/fft-tic-reference).
 
-## Disclaimer
+The Trails of Cold Steel and Final Fantasy Tactics mods are independent fan projects. They are not affiliated with or endorsed by Nihon Falcom, Square Enix or the games' publishers. Game names and trademarks belong to their owners. Gymmons and Moddin are original Petonexus projects.
 
-Trails of Cold Steel VR, Cold Steel DLSS, Class VII HD, Pixel Revival, and FFT Auto Chess are independent, fan-made mods. They are not affiliated with or endorsed by Nihon Falcom, Square Enix, or the publishers of the supported games. Game names and related trademarks belong to their owners. Gymmons and Moddin are original Petonexus projects.
+</details>
+
+<div align="center">
+
+[Back to top](#petonexus) · [Support on Ko-fi](https://ko-fi.com/petonexus)
+
+</div>
