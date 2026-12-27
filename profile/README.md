@@ -2,27 +2,21 @@
 
 # Petonexus
 
-A one-person studio making PC mods, modding tools and a mobile fitness game.
+A one-person studio making PC game mods and Gymmons, a mobile fitness game.
 
 <table>
   <tr>
-    <td align="center" valign="top" width="420">
+    <td align="center" valign="top" width="280">
       <a href="#user-content-trails-of-cold-steel"><img src="https://www.trailsvr.pro/px/arcus.png" width="54" alt=""><br><b>Trails of Cold Steel</b></a><br>
-      <sub>VR &amp; visual mods</sub>
+      <sub>VR &amp; graphics</sub>
     </td>
-    <td align="center" valign="top" width="420">
+    <td align="center" valign="top" width="280">
       <a href="#user-content-final-fantasy-tactics"><img src="https://fft-autochess.trailsvr.pro/game/icons/battle.png" height="54" alt=""><br><b>Final Fantasy Tactics</b></a><br>
       <sub>Auto Chess beta</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="280">
       <a href="#user-content-gymmons"><img src="https://gymmons.app/images/gymmons/nature/capybud/original/default.png" width="54" alt=""><br><b>Gymmons</b></a><br>
-      <sub>Mobile fitness game</sub>
-    </td>
-    <td align="center" valign="top">
-      <a href="#user-content-moddin-desktop"><img src="https://raw.githubusercontent.com/petonexus/moddin-desktop/main/src-tauri/icons/128x128@2x.png" width="54" alt=""><br><b>Moddin Desktop</b></a><br>
-      <sub>PC mod manager</sub>
+      <sub>Fitness game</sub>
     </td>
   </tr>
 </table>
@@ -96,12 +90,6 @@ Earn XP, hatch GymOvos and evolve your Gymmons with real workouts. Log a session
 
 **[Google Play](https://play.google.com/store/apps/details?id=com.petonexus.gymmonsfront)** · **[App Store](https://apps.apple.com/br/app/gymmons/id6798862893)** · [Gymmons website](https://gymmons.app/app)
 
-## Moddin Desktop
-
-Moddin finds your Steam and Epic games on Windows 10 and 11 (x64). Preview each change before installation and roll it back later from an automatic backup. [Community recipes](https://github.com/petonexus/moddin-community-capabilities) include UEVR, OBS VR Capture, OptiScaler and ReShade.
-
-**[Download beta](https://github.com/petonexus/moddin-desktop/releases)** · [User guide](https://github.com/petonexus/moddin-desktop/blob/main/docs/USER-GUIDE.md) · [Submit a recipe](https://github.com/petonexus/moddin-community-capabilities/blob/main/SUBMITTING.md)
-
 ---
 
 <details>
@@ -110,7 +98,7 @@ Moddin finds your Steam and Epic games on Windows 10 and 11 (x64). Preview each 
 - Trails VR loads through [SenPatcher](https://github.com/AdmiralCurtiss/SenPatcher) by AdmiralCurtiss.
 - FFT Auto Chess runs on [Reloaded-II](https://github.com/Reloaded-Project/Reloaded-II) and uses Nenkai's [FFT Mod Loader](https://github.com/Nenkai/fftivc.utility.modloader) and [FaithFramework](https://github.com/Nenkai/FaithFramework). Development also draws on skeewirt's [fft-tic-reference](https://github.com/skeewirt/fft-tic-reference).
 
-The Trails of Cold Steel and Final Fantasy Tactics mods are independent fan projects. They are not affiliated with or endorsed by Nihon Falcom, Square Enix or the games' publishers. Game names and trademarks belong to their owners. Gymmons and Moddin are original Petonexus projects.
+The Trails of Cold Steel and Final Fantasy Tactics mods are independent fan projects. They are not affiliated with or endorsed by Nihon Falcom, Square Enix or the games' publishers. Game names and trademarks belong to their owners. Gymmons is an original Petonexus game.
 
 </details>
 
