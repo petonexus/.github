@@ -6,15 +6,21 @@ A one-person studio making PC game mods and Gymmons, a mobile fitness game.
 
 <table>
   <tr>
-    <td align="center" valign="top" width="280">
+    <td align="center" valign="top" width="420">
+      <a href="#user-content-death-stranding-2-vr"><img src="https://raw.githubusercontent.com/petonexus/.github/main/profile/ds2-vr.png" width="54" alt=""><br><b>Death Stranding 2</b></a><br>
+      <sub>VR alpha</sub>
+    </td>
+    <td align="center" valign="top" width="420">
       <a href="#user-content-trails-of-cold-steel"><img src="https://www.trailsvr.pro/px/arcus.png" width="54" alt=""><br><b>Trails of Cold Steel</b></a><br>
       <sub>VR &amp; graphics</sub>
     </td>
-    <td align="center" valign="top" width="280">
+  </tr>
+  <tr>
+    <td align="center" valign="top">
       <a href="#user-content-final-fantasy-tactics"><img src="https://fft-autochess.trailsvr.pro/game/icons/battle.png" height="54" alt=""><br><b>Final Fantasy Tactics</b></a><br>
       <sub>Auto Chess beta</sub>
     </td>
-    <td align="center" valign="top" width="280">
+    <td align="center" valign="top">
       <a href="#user-content-gymmons"><img src="https://gymmons.app/images/gymmons/nature/capybud/original/default.png" width="54" alt=""><br><b>Gymmons</b></a><br>
       <sub>Fitness game</sub>
     </td>
@@ -22,6 +28,16 @@ A one-person studio making PC game mods and Gymmons, a mobile fitness game.
 </table>
 
 </div>
+
+## Death Stranding 2 VR
+
+<a href="https://youtu.be/k7Zs30qusLo"><img align="right" width="30%" src="https://img.youtube.com/vi/k7Zs30qusLo/maxresdefault.jpg" alt="Watch the Death Stranding 2 VR alpha trailer"></a>
+
+Make deliveries in first person. Stow cargo over your shoulder, grab your backpack straps for balance and spread your hands to extend a ladder.
+
+Free OpenXR mod for *Death Stranding 2: On the Beach* on Steam for Windows. Requires two motion controllers. **Back up your saves before playing.**
+
+**[Download alpha](https://github.com/petonexus/ds2-vr-releases/releases)** · [Player guide](https://github.com/petonexus/ds2-vr-releases) · [Trailer](https://youtu.be/k7Zs30qusLo) · [Source code](https://github.com/petonexus/ds2-vr)
 
 ## Trails of Cold Steel
 
@@ -98,7 +114,7 @@ Earn XP, hatch GymOvos and evolve your Gymmons with real workouts. Log a session
 - Trails VR loads through [SenPatcher](https://github.com/AdmiralCurtiss/SenPatcher) by AdmiralCurtiss.
 - FFT Auto Chess runs on [Reloaded-II](https://github.com/Reloaded-Project/Reloaded-II) and uses Nenkai's [FFT Mod Loader](https://github.com/Nenkai/fftivc.utility.modloader) and [FaithFramework](https://github.com/Nenkai/FaithFramework). Development also draws on skeewirt's [fft-tic-reference](https://github.com/skeewirt/fft-tic-reference).
 
-The Trails of Cold Steel and Final Fantasy Tactics mods are independent fan projects. They are not affiliated with or endorsed by Nihon Falcom, Square Enix or the games' publishers. Game names and trademarks belong to their owners. Gymmons is an original Petonexus game.
+The Death Stranding 2, Trails of Cold Steel and Final Fantasy Tactics mods are independent fan projects. They are not affiliated with or endorsed by Kojima Productions, Sony Interactive Entertainment, Nixxes, Nihon Falcom, Square Enix or the games' publishers. Game names and trademarks belong to their owners. Gymmons is an original Petonexus game.
 
 </details>
 
