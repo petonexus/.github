@@ -35,7 +35,9 @@ A one-person studio making PC game mods and Gymmons, a mobile fitness game.
 
 Make deliveries in first person. Stow cargo over your shoulder, grab your backpack straps for balance and spread your hands to extend a ladder.
 
-Free OpenXR mod for *Death Stranding 2: On the Beach* on Steam for Windows. Requires two motion controllers. **Back up your saves before playing.**
+Throw punches, raise your fists to block or swing a cargo case at an enemy. Reload by hand with a fresh magazine from your hip. On the coffin board, crouch while accelerating to boost, then rise with both arms up to jump.
+
+**Free and open source.** You’ll need *Death Stranding 2: On the Beach* on Steam for Windows, an OpenXR headset and two motion controllers.
 
 **[Download alpha](https://github.com/petonexus/ds2-vr-releases/releases)** · [Player guide](https://github.com/petonexus/ds2-vr-releases) · [Trailer](https://youtu.be/k7Zs30qusLo) · [Source code](https://github.com/petonexus/ds2-vr)
 
